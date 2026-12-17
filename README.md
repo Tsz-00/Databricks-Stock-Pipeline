@@ -14,5 +14,3 @@ This project aim to produce stock streaming ETL data pipeline by leveraging Data
 ## Stock streaming pipeline:
 * Run pipeline `databricks bundle run stock_streaming_pipeline -t dev`
 <img width="2880" height="1468" alt="image" src="https://github.com/user-attachments/assets/80092708-5f60-4bb0-ab17-60b8b3d3ebf8" />
-medallion architecture# airflow_data_pipeline
-This project aim to produce gaming (Clash Royale) ETL data pipeline by leveraging Apache Airflow, Docker Compose, PostgreSQL, Python, Gaming API technique.
